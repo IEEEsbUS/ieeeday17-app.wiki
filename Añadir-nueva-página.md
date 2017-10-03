@@ -14,7 +14,7 @@ declarations: [
 entryComponents: [  
 	Nom_PAG
 
-
+Para agregarlo como nuevo módulo hay que agregarlo a los _import _y listados del resto de módulos en el archivo 'src/app/app.module.ts'
 
 ## Añadir la página al menú
 
