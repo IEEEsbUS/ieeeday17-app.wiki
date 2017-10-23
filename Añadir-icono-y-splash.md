@@ -1,4 +1,4 @@
-# Icono y splash
+# Icono y splash (Desactualizado para las nuevas versiones de ionic)
 Info aquí ([icono](https://cordova.apache.org/docs/en/latest/config_ref/images.html) y [splash](https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-splashscreen/)) con plantillas para crear
 el icono y el splash
 
